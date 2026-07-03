@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Team Leave Scheduler</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Team Leave Scheduler</h1>
+  <p class="subtitle">Next 30 days, all teams</p>
+  <p id="today-date" class="today-date"></p>
+
+  <section id="submit-section">
+    <h2>Submit a leave request</h2>
+    <form id="leave-form">
+      <label>
+        Employee
+        <select id="employee-select" required></select>
+      </label>
+      <label>
+        Start date
+        <input type="date" id="start-date" required />
+      </label>
+      <label>
+        End date
+        <input type="date" id="end-date" required />
+      </label>
+      <label>
+        Reason (optional)
+        <input type="text" id="reason" placeholder="e.g. family trip" />
+      </label>
+      <button type="submit">Submit request</button>
+    </form>
+    <p id="submit-feedback"></p>
+  </section>
+
+  <section id="approved-section">
+    <h2>Approved leave — next 30 days</h2>
+    <table id="approved-table">
+      <thead>
+        <tr>
+          <th>Employee</th>
+          <th>Team</th>
+          <th>Start</th>
+          <th>End</th>
+          <th>Status</th>
+          <th>Reason</th>
+        </tr>
+      </thead>
+      <tbody id="approved-table-body"></tbody>
+    </table>
+  </section>
+
+  <section id="pending-section">
+    <h2>Pending and upcoming leave requests</h2>
+    <table id="pending-table">
+      <thead>
+        <tr>
+          <th>Employee</th>
+          <th>Team</th>
+          <th>Start</th>
+          <th>End</th>
+          <th>Status</th>
+          <th>Reason</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="pending-table-body"></tbody>
+    </table>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

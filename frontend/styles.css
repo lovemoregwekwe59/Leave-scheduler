@@ -1,0 +1,62 @@
+body {
+  font-family: -apple-system, system-ui, sans-serif;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #222;
+}
+
+h1 { margin-bottom: 0.2rem; }
+.subtitle { color: #666; margin-top: 0; }
+
+section { margin-bottom: 2.5rem; }
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+  gap: 0.25rem;
+}
+
+input, select {
+  padding: 0.4rem;
+  font-size: 0.95rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.4rem 0.6rem;
+  border-bottom: 1px solid #ddd;
+  font-size: 0.9rem;
+}
+
+.status-pending { color: #946c00; }
+.status-approved { color: #1a7f37; }
+.status-rejected { color: #cf222e; }
+
+#submit-feedback {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.action-btn {
+  margin-right: 0.3rem;
+  font-size: 0.8rem;
+}
