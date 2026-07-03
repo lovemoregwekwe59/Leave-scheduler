@@ -13,6 +13,10 @@ hour time expectation — the value-add was in making (and being able to
 defend) the design decisions around the ambiguous rule, not in typing
 speed.
 
+Repository history note: the project was initially developed outside Git
+and later migrated into a repository. Subsequent changes and improvements
+were tracked through Git commits.
+
 ## Two most useful prompts
 
 1. **"Don't enforce the 30% cap at submission time — think about when it
