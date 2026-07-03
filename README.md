@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Team Leave Scheduler
 
 A small internal tool for a manager to view approved leave for the next
@@ -129,3 +130,6 @@ the cap. The overlap rule only blocks against an employee's existing
 **approved** leave; two pending requests for the same person can coexist
 until a manager acts on one of them. Requests may only start on or after
 today. Full reasoning and alternatives considered are in DECISIONS.md.
+=======
+# Leave-scheduler
+>>>>>>> b2379cd4df340345d45e5234959d5e4db5672332
